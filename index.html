@@ -324,7 +324,7 @@ function startHack() {
       if (displayed.length > 3) displayed.shift();
       logBox.innerHTML = displayed.map(l => `<div>> ${l}</div>`).join('');
     }
-  }, 350);
+  }, 150);
 
   const progressInterval = setInterval(() => {
     progress += Math.random() * 4 + 2;
@@ -333,11 +333,11 @@ function startHack() {
       fill.style.width = '100%';
       clearInterval(progressInterval);
       clearInterval(logInterval);
-      setTimeout(showSuccess, 300);
+      setTimeout(showSuccess, 200);
     } else {
       fill.style.width = progress + '%';
     }
-  }, 80);
+  }, 300);
 }
 
 function showSuccess() {
